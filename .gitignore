@@ -1,0 +1,4 @@
+node_modules/
+data/libros.json
+.env
+.DS_Store
